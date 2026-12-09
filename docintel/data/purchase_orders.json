@@ -1,0 +1,23 @@
+[
+  {
+    "po_number": "PO-2026-0101",
+    "vendor_name": "Andaman Office Supply Co., Ltd.",
+    "approved_total": 10700.00,
+    "currency": "THB",
+    "status": "OPEN"
+  },
+  {
+    "po_number": "PO-2026-0102",
+    "vendor_name": "Phuket Fresh Foods Supply",
+    "approved_total": 25680.00,
+    "currency": "THB",
+    "status": "OPEN"
+  },
+  {
+    "po_number": "PO-2026-0103",
+    "vendor_name": "Coastal Packaging Ltd.",
+    "approved_total": 8560.00,
+    "currency": "THB",
+    "status": "OPEN"
+  }
+]
